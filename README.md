@@ -2,6 +2,13 @@
 
 Due personaggi portatili per Windows x64, **DesktopCat** e **DesktopCompanion**. Usano lo stesso motore in `internal/pet` e vengono compilati in due eseguibili separati.
 
+## Download per Windows x64
+
+- [Scarica DesktopCat (.exe)](https://github.com/mvedana/interactiveWindowsDesktopFriend/releases/download/v1.0.0/DesktopCat-Windows-x64.exe) con gli sprite del gatto.
+- [Scarica DesktopCompanion (.exe)](https://github.com/mvedana/interactiveWindowsDesktopFriend/releases/download/v1.0.0/DesktopCompanion-Windows-x64.exe) con il personaggio neutro, senza sprite privati.
+
+Per avviarli basta un doppio clic, senza installazione. [Vedi la release v1.0.0 su GitHub](https://github.com/mvedana/interactiveWindowsDesktopFriend/releases/tag/v1.0.0).
+
 ## DesktopCat in azione
 
 Le due schermate sono ricostruzioni su un desktop fittizio, con gli sprite del gatto e i comandi del menu in italiano.
