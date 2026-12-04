@@ -1,0 +1,10 @@
+/dist/
+/cmd/desktopcompanion/local-sprites/
+*.exe
+*.zip
+*.jpg
+*.jpeg
+*.heic
+*.webp
+.env
+.env.*

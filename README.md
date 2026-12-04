@@ -1,0 +1,35 @@
+# Interactive Windows Desktop Friend
+
+Due personaggi portatili per Windows x64, **DesktopCat** e **DesktopCompanion**. Usano lo stesso motore in `internal/pet` e vengono compilati in due eseguibili separati.
+
+## Scaricare e compilare
+
+1. Su GitHub apri **Code → Download ZIP**, poi estrai il progetto. Se usi Git, puoi scaricarlo anche così:
+
+   ```powershell
+   git clone https://github.com/mvedana/interactiveWindowsDesktopFriend.git
+   cd interactiveWindowsDesktopFriend
+   ```
+
+2. Installa [Go](https://go.dev/dl/) 1.23 o successivo e apri PowerShell nella cartella del progetto.
+3. Esegui `.\build.ps1`. I file `DesktopCat-Windows-x64.exe` e `DesktopCompanion-Windows-x64.exe` vengono creati nella cartella `dist`.
+4. Chiudi le versioni già aperte dal menu vicino all’orologio prima di avviare i nuovi file.
+
+DesktopCat include i suoi sprite. DesktopCompanion usa un personaggio neutro disegnato dal programma e può essere compilato anche con sprite locali.
+
+## Aggiungere gli sprite locali di DesktopCompanion
+
+1. Crea la cartella `cmd/desktopcompanion/local-sprites`.
+2. Copia nella cartella i **32 PNG con sfondo trasparente**. Se parti dallo ZIP dei sorgenti di DesktopCompanion, copia i file **dentro** la sua cartella `frames` direttamente in `local-sprites`.
+3. Usa quattro fotogrammi (`_0`–`_3`) per ognuna delle azioni `idle`, `walk`, `run`, `sit`, `sleep`, `jump`, `stretch` e `play`. Per esempio `idle_0.png`, `idle_1.png`, `idle_2.png` e `idle_3.png`. Gli sprite originali di Companion sono quadrati da 256 × 256 pixel.
+4. Esegui `.\build.ps1 -SpriteCompanionLocali`. Il file `dist/DesktopCompanion-Privato-Windows-x64.exe` incorpora le immagini e puoi spostarlo senza portare con te la cartella degli sprite.
+
+Git ignora la cartella degli sprite locali e quella degli eseguibili. Se gli sprite raffigurano una persona, tieni in locale anche l’eseguibile privato, perché contiene le immagini.
+
+Per sostituire gli sprite del gatto, usa gli stessi nomi in `cmd/desktopcat/frames`. Gli sprite inclusi sono da 224 × 224 pixel. I file in questa cartella fanno parte del repository.
+
+## Comandi
+
+Fai clic destro sul personaggio o sull’icona vicino all’orologio per aprire il menu in italiano. Puoi cambiare dimensione, mettere in pausa, seguire il puntatore e spostare il personaggio tra schermi. Trascinalo sul bordo superiore di una finestra per farlo camminare lì. Se la finestra si sposta, il personaggio cade verso una finestra sottostante o verso la barra.
+
+Per eseguire i test su Windows, usa `go test ./...` dalla radice.
