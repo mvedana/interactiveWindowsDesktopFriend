@@ -2,6 +2,18 @@
 
 Due personaggi portatili per Windows x64, **DesktopCat** e **DesktopCompanion**. Usano lo stesso motore in `internal/pet` e vengono compilati in due eseguibili separati.
 
+## DesktopCat in azione
+
+Le due schermate sono ricostruzioni su un desktop fittizio, con gli sprite del gatto e i comandi del menu in italiano.
+
+![DesktopCat cammina sul bordo superiore di una finestra di esempio.](docs/images/desktopcat-finestra.png)
+
+*Trascina il gatto sul bordo superiore di una finestra per farlo camminare lì.*
+
+![Menu di DesktopCat con pausa, dimensioni e opzioni di movimento.](docs/images/desktopcat-menu.png)
+
+*Fai clic destro sul gatto o sulla sua icona vicino all’orologio per aprire il menu.*
+
 ## Scaricare e compilare
 
 1. Su GitHub apri **Code → Download ZIP**, poi estrai il progetto. Se usi Git, puoi scaricarlo anche così:
@@ -16,6 +28,14 @@ Due personaggi portatili per Windows x64, **DesktopCat** e **DesktopCompanion**.
 4. Chiudi le versioni già aperte dal menu vicino all’orologio prima di avviare i nuovi file.
 
 DesktopCat include i suoi sprite. DesktopCompanion usa un personaggio neutro disegnato dal programma e può essere compilato anche con sprite locali.
+
+## Gli sprite del gatto
+
+La tavola mostra i 32 fotogrammi organizzati in otto azioni. Ogni azione ha quattro PNG trasparenti da 224 × 224 pixel, numerati da `_0` a `_3`. La griglia serve a far vedere la trasparenza.
+
+![I 32 sprite di DesktopCat per riposo, camminata, corsa, posa da seduto, sonno, salto, stiracchiamento e gioco.](docs/images/desktopcat-sprite.png)
+
+[Apri i PNG originali nella cartella degli sprite](cmd/desktopcat/frames).
 
 ## Aggiungere gli sprite locali di DesktopCompanion
 
