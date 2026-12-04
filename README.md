@@ -9,6 +9,18 @@ Due personaggi portatili per Windows x64, **DesktopCat** e **DesktopCompanion**.
 
 Per avviarli basta un doppio clic, senza installazione. [Vedi la release v1.0.0 su GitHub](https://github.com/mvedana/interactiveWindowsDesktopFriend/releases/tag/v1.0.0).
 
+### Sbloccare un eseguibile scaricato
+
+Verifica di aver scaricato il file `.exe` dai link di questa pagina.
+
+1. In Esplora file, fai clic destro sul file scaricato e scegli **Proprietà**.
+2. Nella scheda **Generale**, in basso, seleziona **Annulla blocco** se la casella è presente.
+3. Premi **Applica**, poi **OK**, e apri il file con un doppio clic.
+
+Questo passaggio rimuove il blocco del singolo file. [Documentazione Microsoft sullo sblocco dei file](https://learn.microsoft.com/it-it/powershell/module/microsoft.powershell.utility/unblock-file#note).
+
+Se all’avvio compare l’avviso di SmartScreen **Windows ha protetto il PC**, fai clic su **Ulteriori informazioni** e poi su **Esegui comunque**, se il pulsante è disponibile e hai verificato l’origine del file. Su un PC gestito da un’organizzazione l’opzione può essere disabilitata. [Documentazione Microsoft su SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation#what-to-expect-when-you-publish-a-new-app).
+
 ## DesktopCat in azione
 
 Le due schermate sono ricostruzioni su un desktop fittizio, con gli sprite del gatto e i comandi del menu in italiano.
